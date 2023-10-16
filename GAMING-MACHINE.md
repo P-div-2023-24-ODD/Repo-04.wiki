@@ -34,7 +34,7 @@ Design a semi-automatic gaming machine, which is portable and user-friendly havi
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Activity 1 |   |  
 -- | -- | --
@@ -51,7 +51,7 @@ TEAM 4 | Functions from User Perspective | Functions from Designer perspective |
 </html>
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Activity - 3 : Morphological Chart
 --
@@ -88,6 +88,70 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+  | Activity 4 - Selection of means for each concepts
+-- | --
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+1) LED INDICATION | USING STRIP LIGHTS | USING WALL MOUNTED LIGHT | BLINKING LIGHTS | LED MATRIX DISPLAY
+2) SOUND INDICATION | BEEP | BUZZER | MUSIC | VOICE MESSAGE
+3) DISPLAYING INSTRUCTIONS | HANDWRITTEN | DIGITAL |   |  
+4) CONTROLS | JOYSTICK | BUTTON | TOUCHPAD | JACK
+5) CALCULATION | MANUAL | AUTOMATIC |   |  
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+
+FUNCTION TREE
+
+![Screenshot (17)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/2580ed70-0c15-4427-aa19-7587669deb38)
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Task 1- Assign weights to the objectives
+--
+  | Objectives | Weights |   |  
+  | Safety | 9 |   |  
+  | Ease of use | 6 |   |  
+  | Portability | 4 |   |  
+  | Use of standard parts | 3 |   |  
+  | Cost | 2 |   |  
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
+--
+Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+Safety | 9 | ( - ) | ( - ) | datum | ( + )
+Ease of use | 6 | ( + ) | ( + ) | datum | ( ++ )
+Portability | 4 | ( + ) | ( ++ ) | datum | ( + )
+Use of standard parts | 3 | ( + ) | ( + ) | datum | ( + )
+Cost | 2 | ( + ) | ( + ) | datum | ( + )
+Score(+) |   | 15 | 19 | 0 | 30
+Score (-) |   | 9 | 9 | 0 | 0
+Total |   | 6 | 10 | 0 | 30
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+FUNCTION CLUSTERING
+
+![Screenshot (19)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/659b4a98-a223-42fc-acb8-67e86a6fd0d5)
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
 Activity 2.2  : Subsystem List
 --
 SL. No. | Subsystem
@@ -95,6 +159,38 @@ SL. No. | Subsystem
 2 | controlling unit (joystick)
 3 | playing board
 4 | output unit
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Activity 3- 15 mins |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+Activity 3  : Interaction Details
+  |   |   |   |   |  
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |   |  
+Spatial |   |   |   |   |  
+Data | ✔️ | ✔️ | ✔️ |   |  
+Material |   | ✔️ |   |   |  
+  |   |   |   |   |  
+  |   |   |   |   |  
+Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4 |   |  
+Spatial |   |   |   |   |  
+Data | ✔️ | ✔️ | ✔️ |   |  
+Material |   |   |   |   |  
+  |   |   |   |   |  
+Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 |   |  
+Spatial |   |   |   |   |  
+Data | ✔️ | ✔️ | ✔️ |   |  
+Material |   |   |   |   |  
+  |   |   |   |   |  
+Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 |   |  
+Spatial |   |   |   |   |  
+Data | ✔️ | ✔️ | ✔️ |   |  
+Material |   |   |   |   |  
 
 <!--EndFragment-->
 </body>
