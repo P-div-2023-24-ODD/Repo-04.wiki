@@ -38,7 +38,7 @@ Design a semi-automatic gaming machine, which is portable and user-friendly havi
 
 Activity 1 |   |  
 -- | -- | --
-TEAM 4 | Functions from User Perspective | Functions from Designer perspective |  
+|TEAM 4 | Functions from User Perspective | Functions from Designer perspective |  
 1 | THE DEVICE SHOULD BE PORTABLE | THE DEVICE SHOULD BE SEMI-AUTOMATIC |  
 2 | IT SHOULD DISPLAY THE INSTRUCTIONS TO THE USER | IT SHOULD HAVE LED OR SOUND INDICATION |  
 3 | THERE SHOULD BE SOME KIND OF INDICATIONS TO THE USER | IT SHOULD DISPLAY THE TIME REMAINING TO THE USER |  
@@ -55,32 +55,12 @@ TEAM 4 | Functions from User Perspective | Functions from Designer perspective |
 
 Activity - 3 : Morphological Chart
 --
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | INDICATIONS | LED | SOUND | DIGITAL DISPLAY | VIBRATION FEEDBACK
-
-
-
-
-
-2 | DISPLAY | HAND WRTTIEN INSTRUCTIONS | LED DISPLAY | DIGITAL DISPLAY |  
-
-
-
-
-
-3 | CONTROLLING | JOYSTICK | BUTTONS | TOUCH PAD | UPDOWN SWITCH
-
-
-
-
-
-4 | COMPUTING | MANUAL | AUTOMATIC |   |  
-
-
-
-
-
-
+|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
+|-----------|--------------|---------|---------|---------|--------|
+|1 | INDICATIONS | LED | SOUND | DIGITAL DISPLAY | VIBRATION FEEDBACK|
+|2 | DISPLAY | HAND WRTTIEN INSTRUCTIONS | LED DISPLAY | DIGITAL DISPLAY |  
+|3 | CONTROLLING | JOYSTICK | BUTTONS | TOUCH PAD | UPDOWN SWITCH|
+|4 | COMPUTING | MANUAL | AUTOMATIC |   |  
 <!--EndFragment-->
 </body>
 </html>
