@@ -101,8 +101,6 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |02 |Computing |
 |03 |contolling |
 |04 |Indicating |
-|05 | |
-|06 | |
 
 <!--EndFragment-->
 </body>
