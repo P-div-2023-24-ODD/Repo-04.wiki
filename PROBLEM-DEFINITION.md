@@ -19,7 +19,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |7. | Should the machine be user friendly? | Yes | Objective|
 |8. | What other features are expected? | It should have a indicator to tell completion of game and start of game | Function|
 |9. | How much machine can cost? | Try to make it within Rs 4000 | Constraint|
-
+|10 |What is the mode of playing?|It accepts user's mode of controlling |Function| 
 <!--EndFragment-->
 </body>
 </html>
@@ -97,10 +97,10 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 
 |Sl.No | Functions|
 |------|----------|
-|01 | |
-|02 | |
-|03 | |
-|04 | |
+|01 |Displaying |
+|02 |Computing |
+|03 |contolling |
+|04 |Indicating |
 |05 | |
 |06 | |
 
