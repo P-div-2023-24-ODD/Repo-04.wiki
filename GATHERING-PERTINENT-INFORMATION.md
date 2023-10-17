@@ -43,7 +43,12 @@ PHOTO:-
 
 **COMPONENTS REQUIRED**:-CARDBOARD, ADRINO MOTHERBOARD, KICKERS AND SLINGSHOTS, SWITCHES, RAMPS, SMALL BALL 
 
-_LINK WE REFERD TO_ :-
+_LINK WE REFERD TO_ :-https://youtu.be/LOtaakjrcBU?feature=shared
+
+PHOTO:-
+
+![WhatsApp Image 2023-10-17 at 13 11 01_5aefccda](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/5626bc76-43a8-43b6-8e6f-a8caaf827e39)
+
 
 
 
