@@ -1,8 +1,8 @@
-[Need statement:](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#need-statement)
+[Need statement:](1.-Problem-Definition#need-statement)
 
 A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE.
 
-[1.1 Question and answer](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#11-question-and-answer)
+[1.1 Question and answer](1.-Problem-Definition#11-question-and-answer)
 
 <html>
 <body>
@@ -24,7 +24,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 </body>
 </html>
 
-[1.2 Basic Survey and requirements](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#12-basic-survey-and-requirements)
+[1.2 Basic Survey and requirements](1.-Problem-Definition#12-basic-survey-and-requirements)
 
               Table 2: Observation from a literature survey
 
@@ -44,7 +44,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 </body>
 </html>
 
-[1.3 Identifying Client's Objectives](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#13-identifying-clients-objectives)
+[1.3 Identifying Client's Objectives](1.-Problem-Definition#13-identifying-clients-objectives)
 
            Table 3: Objectives identified
 
@@ -63,7 +63,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 </body>
 </html>
 
-#[1.4 Identify constraints](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#14-identify-constraints)
+[1.4 Identify constraints](1.-Problem-Definition#14-identify-constraints)
 
       Table 4: Identified Constraints
 
@@ -87,7 +87,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 </body>
 </html>
 
-[1.5 Establish Functions](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#15-establish-functions)
+[1.5 Establish Functions](1.-Problem-Definition#15-establish-functions)
 
           Table 5: Identified Functions
 
