@@ -14,8 +14,8 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |2. | Machine should be fixed or portable? | The Machine should be portable | Objective|
 |3. | What should be the maximum weight of Machine? | Less than 2kgs | Constraint|
 |4. | What should be the Size of Machine? | Dimensions : 1.5 ft X 1.5 ft X 1.5 ft | Constraint|
-|5. | | | Constraint|
-|6. | | | Constraint|
+|5. |How many people does the machine support at a time |Allows one person to play at a time | Constraint|
+|6. |How many attempts does the machine provide to a user |Tt gives two attempts per person | Constraint|
 |7. | Should the machine be user friendly? | Yes | Objective|
 |8. | What other features are expected? | It should have a indicator to tell completion of game and start of game | Function|
 |9. | How much machine can cost? | Try to make it within Rs 4000 | Constraint|
@@ -37,7 +37,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |1. | Weight of Machine | It should be easy to carry and transportable|
 |2. | No of operations | The machine should work fine for at least 10 attempts|
 |3. | Cost | Machine should be built with minimum budget|
-|4. |  | |
+|4. | Gaming modes |it should support different gaming modes based on user's requirement |
 |5. | Materials to be used | Materials used to build, must be non toxic and light weight|
 
 <!--EndFragment-->
@@ -56,7 +56,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |------|-----------|
 |01 | Machine should be Semi-automatic.|
 |02 | Machine should be portable.|
-|03 | |
+|03 |Machine should support different gaming modes. |
 |04 | Machine should be User-friendly.|
 
 <!--EndFragment-->
@@ -75,9 +75,9 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |------|------------|
 |01 | Machine should be less weighted.|
 |02 | Dimensions 5 cubic ft|
-|03 | |
-|04 | |
-|05 ||
+|03 |Only 1 person can play at a time |
+|04 |The machine provides 2 attempts per person |
+|05 |Maximum duration of each round is 3 minutes|
 |06 | The machine should work for 3 HRS continuously.|
 |07 | Machine should be durable for 8 to 10 uses.|
 |08 | It must be made up of non-toxic material.|
