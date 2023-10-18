@@ -15,11 +15,12 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 |3. | What should be the maximum weight of Machine? | Less than 2kgs | Constraint|
 |4. | What should be the Size of Machine? | Dimensions : 1.5 ft X 1.5 ft X 1.5 ft | Constraint|
 |5. |How many people does the machine support at a time |Allows one person to play at a time | Constraint|
-|6. |How many attempts does the machine provide to a user |Tt gives two attempts per person | Constraint|
+|6. |How many attempts does the machine provide to a user |It gives two attempts per person | Constraint|
 |7. | Should the machine be user friendly? | Yes | Objective|
-|8. | What other features are expected? | It should have a indicator to tell completion of game and start of game | Function|
+|8. | What other features are expected? | It should indicate after completion and start of game | Function|
 |9. | How much machine can cost? | Try to make it within Rs 4000 | Constraint|
-|10 |What is the mode of playing?|It accepts user's mode of controlling |Function| 
+|10. |What is the mode of playing?|It accepts user's mode of controlling |Function|
+|11. |How the instrcutions can be shown to the user?|By displaying|Function|
 <!--EndFragment-->
 </body>
 </html>
