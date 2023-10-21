@@ -106,3 +106,7 @@ A GAMING MACHINE WHICH CAN PLAYED BY ANYONE, WHICH RELIVES SOME STRESS OF PEOPLE
 <!--EndFragment-->
 </body>
 </html>
+
+[1.6 PROBLEM DEFINITION](1.-Problem-Definition#16-PROBLEM-DEFINITION)
+
+ Design a semi-automatic gaming machine, which is portable and user-friendly having both power and battery supply with no age restriction. It should have diffirent difficulty levels and modes. It should be durable and robust. The overall budget is below RS 4000 and the size should be 2*2 feet. It should also have 2 minutes of game duration per person having 3 attempts. It should have button controls, accuracy in games and pay and use functionality. It should indicate the start win or lose and end of the game.
