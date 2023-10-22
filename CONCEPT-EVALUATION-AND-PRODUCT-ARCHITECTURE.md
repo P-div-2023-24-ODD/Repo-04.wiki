@@ -7,14 +7,14 @@
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
 -- | -- | -- | -- | -- | -- | --
-Safety | 6 | ++ | -- | Datum | + | -
+Safety | 6 | - | -- | Datum | + | ++
 Ease of use | 10 | + | + | Datum | + | +
-Portability | 8 | 0 | - | Datum | + | -
-Maintenance | 5 | + | 0 | Datum | - | -
-Cost | 5 | + | + | Datum | -- | 0
-Score(+) |   | +26 | +15 | 0 | +24 | 10
-Score(-) |   | 0 | -20 | 0 | -15 | -19
-Total |   | 26 | -5 | 0 | 9 | -9
+Portability | 8 | 0 | - | Datum | + | 0
+Maintenance | 5 | - | 0 | Datum | - | +
+Cost | 5 | - | + | Datum | -- | +
+Score(+) |   | +10 | +15 | 0 | +24 | +26
+Score(-) |   | -16 | -20 | 0 | -15 | 0
+Total |   |  | -6 | 0 | 9 | 26
 
 <!--EndFragment-->
 </body>
@@ -29,11 +29,11 @@ Total |   | 26 | -5 | 0 | 9 | -9
 
 Design No. | Objective | Score Allocated | Justification for the Score|
 |----------|-----------|-----------------|----------------------------|
-|1. | Safety | 6 | It has less circuit connection than the Datum
-  | Ease of use | 10 | It has wire so it is easy to use than joystick
-  | Portability | 8 | It is Same weight than Datum
-  | Maintenance | 5 | Less maintenance than Datum
-  | Cost | 5 | Material used in Datum is less compared to this Design
+|1. | Safety | 6 | It is complex circuited
+  | Ease of use | 10 | It uses DC motor and with Buttons than Datum 
+  | Portability | 8 | It is Heavy Weighted than Datum
+  | Maintenance | 5 | More maintenance
+  | Cost | 5 | Same Cost as Datum
 |2. | Safety | 6 | This Design is open circuited
   | Ease of use | 10 | It has joystick which easy to use than Datum
   | Portability | 8 | It is very Difficult to carry because of Open circuit
@@ -49,11 +49,11 @@ Design No. | Objective | Score Allocated | Justification for the Score|
   | Portability | 8 | It is light weight than Datum
   | Maintenance | 5 | High maintenance than Datum because of more circuit connection
   | Cost | 5 | Material used in Datum is less compared to the Design
-|5. | Safety | 6 | It is open circuited
-  | Ease of use | 10 | It uses DC motor and with Buttons than Datum
-  | Portability | 8 | It is Heavy Weighted than Datum
-  | Maintenance | 5 | More maintenance
-  | Cost | 5 | Same Cost as Datum
+|5. | Safety | 6 | It has less circuit connection than the Datum
+  | Ease of use | 10 | It has button so it is easy to use than hand operation
+  | Portability | 8 | It has less weight than Datum
+  | Maintenance | 5 |  Less maintenance than Datum
+  | Cost | 5 | Material used in Datum is more compared to this Design
 
 <!--EndFragment-->
 </body>
