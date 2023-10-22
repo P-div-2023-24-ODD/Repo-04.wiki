@@ -74,3 +74,36 @@ Design No. | Objective | Score Allocated | Justification for the Score|
 3).Display Unit
 4).Controlling unit
 5).Indication unit
+
+<html>
+<body>
+<!--StartFragment-->
+
+[Subsystem list](CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE#51-Subsystem-list)
+
+|1 Processing unit (arduino)|2 controlling unit (joystick)|3 playing board |4 output unit|
+|---------------------------------|---|---|---| 
+|Activity 3 : Interaction Details |   |   |   | 
+|Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | 
+|Spatial |   |   |   |
+|Data | ✔️ | ✔️ | ✔️ |
+|Material |   | ✔️ |   |
+|   |   |   |   |  
+|Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4 |
+|Spatial |   |   |   |
+|Data | ✔️ | ✔️ | ✔️ |
+|Material |   |   |   |
+|   |   |   |   |  
+|Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 |
+|Spatial |   |   |   |  
+|Data | ✔️ | ✔️ | ✔️ |  
+|Material |   |   |   |
+|   |   |   |   |
+|Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|Spatial |   |   |   |   |  
+|Data | ✔️ | ✔️ | ✔️ |
+|Material |   |   |   | 
+
+<!--EndFragment-->
+</body>
+</html>
