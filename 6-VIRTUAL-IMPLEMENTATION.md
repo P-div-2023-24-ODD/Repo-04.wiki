@@ -40,3 +40,6 @@
 
 
 ## **Bill of Materials** ##
+
+| SL NO | Part Name | Name of components | Specifications | Quantity |
+|-------|-----------|--------------------|----------------|----------|
