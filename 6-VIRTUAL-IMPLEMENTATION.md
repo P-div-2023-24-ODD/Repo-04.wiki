@@ -2,6 +2,23 @@
 
 ## **2D Models** 
 
+### BASE ###
+
+![WhatsApp Image 2023-11-15 at 10 24 14_2a4e66ee](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/978f4788-cbc2-4bea-b9b3-603569c45b72)
+
+### ROTATING WHEEL ###
+
+![WhatsApp Image 2023-11-15 at 10 24 15_c65b5611](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/770c60ab-601c-468f-b06f-81dee3b31147)
+
+
+### PADDLE ###
+
+![WhatsApp Image 2023-11-15 at 10 24 15_d9545fe8](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/219246c1-0da5-40bb-9375-d70916bfc7be)
+
+### LOADER ###
+
+![WhatsApp Image 2023-11-15 at 10 24 16_69901909](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/9e72cc6f-8b56-4d57-8b16-eafbed5328d9)
+
 
 ## **3D Models**
 
