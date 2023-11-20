@@ -47,6 +47,10 @@
 
 ![Screenshot (44)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/7aee3d6d-ec2a-47e6-82b7-e583c789e088)
 
+## ASSEMBLY OF PARTS ##
+
+![Screenshot (49)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/3e0e1a1b-379d-432f-9fbe-3980f1d26ce4)
+
 
 ## **Flow Chart** ##
 
