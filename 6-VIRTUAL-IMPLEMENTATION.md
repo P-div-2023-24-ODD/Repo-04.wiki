@@ -6,7 +6,7 @@
 
 ![WhatsApp Image 2023-11-15 at 10 24 14_2a4e66ee](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/978f4788-cbc2-4bea-b9b3-603569c45b72)
 
-### ROTATING WHEEL ###
+### ROTATING WHEEL(Main Target) ###
 
 ![WhatsApp Image 2023-11-15 at 10 24 15_c65b5611](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/770c60ab-601c-468f-b06f-81dee3b31147)
 
@@ -19,6 +19,11 @@
 
 ![WhatsApp Image 2023-11-15 at 10 24 16_69901909](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146411380/9e72cc6f-8b56-4d57-8b16-eafbed5328d9)
 
+### Target 2 ###
+
+![WhatsApp Image 2023-11-20 at 08 20 03_781cf0bf](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/aeb1c5ce-3b20-4626-a53e-3b5cb213e0e8)
+
+
 
 ## **3D Models**
 
@@ -26,7 +31,7 @@
 
 ![Screenshot (47)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/586922b9-0714-4837-95b4-30d602ae9778)
 
-### Rotating Wheel ###
+### Rotating Wheel (Main Target) ###
 
 ![Screenshot (45)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/f45ffd5d-1b66-43a6-8eb9-178cef4dd7b5)
 
@@ -38,7 +43,7 @@
 
 ![Screenshot (43)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/1aca5e57-f6fc-4cab-9e85-5a76ebb7fd24)
 
-### Obstacle ###
+### Target 2 ###
 
 ![Screenshot (44)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/7aee3d6d-ec2a-47e6-82b7-e583c789e088)
 
