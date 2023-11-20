@@ -35,7 +35,7 @@ HENCE WE REQUIRE A STEPPER MOTOR OF 30 RPM
 
 
 
-MOTOR SIZING OF 2ND  MOTOR
+## MOTOR SIZING OF 2ND  MOTOR ##
 
 Torque = F * r (In N-m) (SI UNIT)
 
@@ -72,7 +72,12 @@ HENCE WE REQUIRE 2 servo motors of 3000 rpm
 
 |SL No. | Component | Quantity | Operating voltage | Operating Current of each Component | Total Current|
 |-- | -- | -- | -- | -- | --|
-
+|1|STEPPER MOTOR|1|5V|||
+|2|SERVO MOTORS|2||||
+|3|ARDINO MOTHERBOARD|1|5-12V||
+|4|LED LIGHTS|4|5V||
+|5|IR SENSOR|2|5V||
+|6|RESISTORS|12|
 
 Total current consumption = mA =
 
