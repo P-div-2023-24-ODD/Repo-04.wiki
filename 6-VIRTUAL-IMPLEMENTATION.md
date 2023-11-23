@@ -27,6 +27,15 @@
 
 ## **3D Models**
 
+![WhatsApp Image 2023-11-23 at 12 45 38_55f6a928](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/bbeae23e-a1a7-49eb-9027-ab8af939218e)
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/3b7e84bb-b258-4583-a761-1f91118399ee)
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/3f066524-dd50-472a-af5d-904e0d31eb94)
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/2ec46d9e-e4f5-4b4c-be2f-c7d1fc58b531)
+
+
 ### BASE ###
 
 ![Screenshot (47)](https://github.com/P-div-2023-24-ODD/Repo-04/assets/146003631/586922b9-0714-4837-95b4-30d602ae9778)
