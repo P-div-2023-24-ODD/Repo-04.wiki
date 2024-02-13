@@ -72,20 +72,20 @@ HENCE WE REQUIRE 2 servo motors of 3000 rpm
 
 |SL No. | Component | Quantity | Operating voltage | Operating Current of each Component | Total Current|
 |-- | -- | -- | -- | -- | --|
-|1|STEPPER MOTOR|1|5V|||
-|2|SERVO MOTORS|2||||
-|3|ARDINO MOTHERBOARD|1|5-12V||
-|4|LED LIGHTS|4|5V||
-|5|IR SENSOR|2|5V||
+|1|DC MOTOR|1|12V|400ma|400ma|
+|2|SERVO MOTORS|2|5V|600ma|1200ma|
+|3|ARDINO MOTHERBOARD|1|5-12V|-|-|
+|4|LED LIGHTS|14|5V|50ma|700ma|
+|5|IR SENSOR|2|5V|20ma|20ma|
 |6|RESISTORS|12|
 
-Total current consumption = mA =
+Total current consumption = 2320mA
 
  Factor of safety = 1.2
 
- Total current consumption(with factor of safety)= 
+ Total current consumption(with factor of safety)= 3A
 
- Therefore we require an adapter of V, A specification.
+ Therefore we require two adapters of 5V, 2A and 12V, 1A specification.
 
 <!--EndFragment-->
 </body>
